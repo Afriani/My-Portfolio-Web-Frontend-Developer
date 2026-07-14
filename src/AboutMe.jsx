@@ -3,7 +3,7 @@ import React, {useEffect, useRef, useState} from 'react';
 
 import MilkyWayBackground from './components/MilkyWayBackground.jsx';
 import FluidBackground from './components/FluidBackground.jsx';
-import profilePicture from './assets/profilepicture.jpeg';
+import profilePicture2 from './assets/IMG_7781.PNG';
 
 import {motion, useInView} from 'framer-motion';
 
@@ -39,16 +39,74 @@ function AboutMe() {
             institution: "NOVI Hogeschool - Netherland",
             year: "MAY 2025 - JANUARY 2026",
             description: "Intensive 6-month program focusing on full stack engineering principles with Java, PostgreSQL, React, CSS, Postman, IntelliJ, Maven, Vite, and Java Script. My final project could be seen in my Github: ",
+            certificate: "https://drive.google.com/file/d/1VF1DEkW1bQAkXKWOQIlZmVsLQrTK1vof/view?usp=sharing",
             github: "https://github.com/Afriani/Zastra---Fullstack-Developer-Eindproject",
+            livecode: "https://zastra-fullstack-developer-eindproj.vercel.app/"
         },
         {
             id: 2,
             degree: "Bachelor of Science and Technology - Minor: Mathematics",
             institution: "UNAS (Universitas Nasional) - Jakarta, Indonesia",
             year: "AUGUST 2006 - SEPTEMBER 2010",
-            description: "During my study, I learned to understand and apply mathematical concepts across various fields such as physics, computer science, and economics. I developed strong analytical and problem-solving skills through logical reasoning and the use of mathematical techniques, as well as the ability to explain complex ideas clearly to others. I also gained experience with programming languages and tools such as Quick Basic, Visual Basic, Turbo Pascal, MATLAB, and SPSS. My graduation thesis focused on analyzing customer behavior in choosing and using banking services using the CHAID (Chi-Squared) method, based on survey data from over 1,000 customers, with the final analysis shared with branch managers."
+            description: "During my study, I learned to understand and apply mathematical concepts across various fields such as physics, computer science, and economics. I developed strong analytical and problem-solving skills through logical reasoning and the use of mathematical techniques, as well as the ability to explain complex ideas clearly to others. I also gained experience with programming languages and tools such as Quick Basic, Visual Basic, Turbo Pascal, MATLAB, and SPSS. My graduation thesis focused on analyzing customer behavior in choosing and using banking services using the CHAID (Chi-Squared) method, based on survey data from over 1,000 customers, with the final analysis shared with branch managers.",
+            certificate: "https://drive.google.com/file/d/1NMjkNUnmGTIV7RoanZJvqqNofG88pBdX/view?usp=sharing"
         }
     ];
+
+    const working = [
+        {
+            id: 1,
+            title: "Full Stack Developer",
+            company: "NOVI Hegechool | Full-time",
+            date: "June 2025 - February 2026",
+            description: "After more than seven years of experience in Dutch and international retail environments, I made a strategic career transition into technology — a field that truly aligns with my long-term ambitions and passion for building digital solutions.\n" +
+                "\n" +
+                "I am passionate about developing responsive, user-focused websites and web applications, and I have a strong interest in emerging technologies, including AI. To formalize my transition, I completed the Full Stack Developer program at NOVI University of Applied Sciences, where I built a solid foundation in programming logic, problem-solving, and application architecture.\n" +
+                "\n" +
+                "During my studies, I designed and developed my own full web application, “ZASTRA,” managing the project from concept and design to implementation. This experience strengthened not only my technical skills but also my ability to work independently, think analytically, and take full ownership of a project.\n" +
+                "\n" +
+                "With a strong customer-oriented background, I naturally approach development from a user perspective focusing on usability, structure, and practical solutions. I am continuously learning, expanding my technical stack, and motivated to grow as a Junior Full Stack or Front-End Developer in a collaborative and forward-thinking environment.",
+            live: "https://zastra-fullstack-developer-eindproj.vercel.app/",
+        },
+
+        {
+            id: 2,
+            title: "Retail Sales Representative",
+            company: "Dutch Retail Company - BONI, JUMBO, PLUS | Full-time",
+            date: "January 2018 - Oktober 2021 | Januari 2023 - May 2025",
+            description: "Daily use of PDA systems for inventory management, inventory " +
+                "checks, expiration date (THT) control, and order processing. Responsible" +
+                " for digital reporting in My HACCP and administrative controls (HACCP " +
+                "compliance, stock control, and inventory audits). Conducted regular " +
+                "inventory checks to ensure accuracy, availability, and proper stock levels." +
+                "Supported customers and colleagues with questions and issue resolution in a " +
+                "fast-paced, dynamic environment. Prioritized tasks effectively under " +
+                "time pressure to ensure smooth department operations."
+        },
+
+        {
+            id: 3,
+            title: "Retail Sales Representative",
+            company: "Amazing Oriental | Full-time",
+            date: "November 2021 - December 2022",
+            description: "Primary point of contact for customers, delivering advice and " +
+                "resolving inquiries and complaints efficiently while maintaining high " +
+                "customer satisfaction. Managed cash register reconciliation, performed " +
+                "daily financial balancing, and ensured accuracy in administrative " +
+                "reporting. Worked independently during shifts, taking full responsibility " +
+                "for operational processes and problem resolution without direct supervision. " +
+                "Handled customer interactions in a fast-paced environment, demonstrating " +
+                "strong communication, conflict resolution, and decision-making skills." +
+                "Demonstrated strong attention to detail, accountability, and the ability " +
+                "to prioritize tasks effectively under time pressure. Strong problem-solving " +
+                "mindset with the ability to analyze issues and implement structured solutions. " +
+                "Experience working independently and taking ownership of tasks from start to " +
+                "completion. Customer-focused approach, translating user needs into practical and " +
+                "efficient solutions. Detail-oriented and organized, ensuring accuracy in both " +
+                "administrative and technical work. Comfortable working in dynamic " +
+                "environments and adapting quickly to new tools and technologies."
+        }
+    ]
 
     const coreSkills = [
         "React", "Next.js", "Node.js", "PostgreSQL", "JavaScript", "HTML5", "CSS",
@@ -70,29 +128,18 @@ function AboutMe() {
     ];
 
     const language = [
-        "Dutch - NT2 II",
+        "Dutch - NT2 II (B2)",
         "English - Professional Level",
         "Bahasa - Native Speaker"
     ]
 
     const hobbies = [
-        "Musics",
-        "Digital Art",
-        "Photography",
-        "Hiking",
-        "Videography",
+        "Gardening",
+        "Cooking",
+        "Reading",
+        "Photography & Videography",
+        "Digital Arts",
         "Basketball"
-    ];
-
-    const certifications = [
-        {
-            id: 1,
-            name: "Responsive Web Design",
-            issuer: "FreeCodeCamp",
-            date: "2025",
-            link: "https://www.freecodecamp.org/certification/fccdebc83fb-73b8-4d5a-bb19-2cb4c4d57b8e/responsive-web-design",
-            image: "/Certificates/ResponsiveWebDesignFreeCodeCamp.png"
-        },
     ];
 
     return (
@@ -182,9 +229,9 @@ function AboutMe() {
                         {/* Left: Profile Image */}
                         <div className="flex-shrink-0">
                             <img
-                                src={profilePicture}
+                                src={profilePicture2}
                                 alt="Afriani"
-                                className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover"
+                                className="w-48 h-48 md:w-44 md:h-64 rounded-full object-cover"
                                 style={{
                                     boxShadow: '0 25px 50px rgba(0, 0, 0, 0.7), 0 0 40px rgba(59, 130, 246, 0.2)'
                                 }}
@@ -210,15 +257,58 @@ function AboutMe() {
                                     <p className="text-blue-300 mb-3">{edu.institution}</p>
                                     <p className="text-gray-400 text-justify mb-4">{edu.description}</p>
                                     {/* GitHub Link */}
-                                    {edu.github && (
+                                    <div className="flex flex-wrap gap-4 mt-2">
+                                        {edu.github && (
+                                            <a
+                                                href={edu.github}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center text-gray-400 hover:text-white transition-colors gap-2 text-sm"
+                                                aria-label={`GitHub repository for ${edu.degree}`}
+                                            >
+                                                <i className="fab fa-github text-lg"></i> View Project Code
+                                            </a>
+    )}
+
+    {edu.certificate && (
+        <a
+            href={edu.certificate}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center text-gray-400 hover:text-white transition-colors gap-2 text-sm"
+            aria-label={`Certificate for ${edu.degree}`}
+        >
+            <i className="fas fa-award text-lg"></i> View Certificate
+        </a>
+    )}
+</div>
+                                </div>
+                            ))}
+                        </div>
+                    </AnimatedSection>
+
+                    {/* Working Experience */}
+                    <AnimatedSection>
+                        <h2 className="text-3xl font-bold mb-8 text-blue-400 border-b border-blue-500/30 pb-2">Working Experience</h2>
+                        <div className="space-y-8">
+                            {working.map(work => (
+                                <div key={work.id} className="bg-white/5 backdrop-blur-sm rounded-lg p-6 border border-white/10 mb-16">
+                                    <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-3">
+                                        <h3 className="text-xl font-bold text-white mb-6">{work.company}</h3>
+                                        <span className="text-blue-400 text-sm mt-1 md:mt-0">{work.date}</span>
+                                    </div>
+                                    <p className="text-blue-300 mb-6">{work.title}</p>
+                                    <p className="text-gray-400 text-justify mb-4">{work.description}</p>
+                                    {/* GitHub Link */}
+                                    {work.live && (
                                         <a
-                                            href={edu.github}
+                                            href={work.live}
                                             target="_blank"
                                             rel="noopener noreferrer"
                                             className="inline-flex items-center text-gray-400 hover:text-white transition-colors gap-2 text-sm"
-                                            aria-label={`GitHub repository for ${edu.degree}`}
+                                            aria-label={`GitHub repository for ${work.live}`}
                                         >
-                                            <i className="fab fa-github text-lg"></i> View Project Code
+                                            <i className="fab fa-github text-lg"></i> Live Demo
                                         </a>
                                     )}
                                 </div>
@@ -286,43 +376,6 @@ function AboutMe() {
                                 >
                                     <span className="text-gray-300">{hobby}</span>
                                 </div>
-                            ))}
-                        </div>
-                    </AnimatedSection>
-
-                    {/* Certifications */}
-                    <AnimatedSection>
-                        <h2 className="text-3xl font-bold mb-8 text-blue-400 border-b border-blue-500/30 pb-2">Certifications</h2>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-8">
-                            {certifications.map(cert => (
-                                <a
-                                    key={cert.id}
-                                    href={cert.link}
-                                    className="rounded-lg p-4 border border-white/10 hover:border-blue-500/50 transition group flex flex-col items-center"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                >
-                                    {/* Bigger certificate image with no background */}
-                                    {cert.image && (
-                                        <div className="mb-4 w-full flex justify-center">
-                                            <img
-                                                src={cert.image}
-                                                alt={`${cert.name} certificate`}
-                                                className="w-full max-h-150 object-contain rounded"
-                                            />
-                                        </div>
-                                    )}
-
-                                    {/* Centered certificate name */}
-                                    <h3 className="text-lg font-bold text-white group-hover:text-blue-400 transition text-center mb-2">
-                                        {cert.name}
-                                    </h3>
-
-                                    <p className="text-blue-300">{cert.issuer}</p>
-                                    <p className="text-gray-500 text-sm mt-2">{cert.date}</p>
-
-                                    <i className="fas fa-external-link-alt text-gray-500 text-sm mt-4"></i>
-                                </a>
                             ))}
                         </div>
                     </AnimatedSection>

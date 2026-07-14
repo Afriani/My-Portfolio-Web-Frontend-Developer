@@ -6,7 +6,7 @@ import './App.css'
 import ScrollToHash from './ScrollToHash';
 
 // Profile Picture
-import profilePicture from "../src/assets/profilepicture.jpeg"
+import profilePicture1 from "../src/assets/IMG_7779.PNG"
 
 // Foto's voor projecten
 import zastra from "./assets/Projects/pictures/Zastra.jpeg"
@@ -255,7 +255,7 @@ function App() {
                                     transition={{ delay: 0.4, duration: 0.7 }}
                                     className="text-xl md:text-3xl text-gray-300 mb-10 leading-relaxed"
                                 >
-                                    Frontend Developer | Web Developer | AI Enthusiast
+                                    Full Stack Developer | Frontend Developer | Web Developer | AI Enthusiast
                                 </motion.p>
 
                                 <motion.div
@@ -281,9 +281,9 @@ function App() {
                                 className="flex-shrink-0"
                             >
                                 <img
-                                    src={profilePicture}
+                                    src={profilePicture1}
                                     alt="Afriani"
-                                    className="w-56 h-56 md:w-80 md:h-80 rounded-full object-cover"
+                                    className="w-78 h-78 md:w-104 md:h-154 rounded-full object-cover"
                                     style={{
                                         boxShadow: '0 30px 60px rgba(0, 0, 0, 0.8), 0 0 50px rgba(59, 130, 246, 0.3)'
                                     }}
